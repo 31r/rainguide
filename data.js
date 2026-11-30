@@ -539,7 +539,7 @@ kennedy_town_station_minibus_terminus,kennedy_town_concourse,2,escalator,Exit A 
 shun_tak_centre,west_spine_west,4,bridge,bridge along Connaught Road Central
 infinitus_plaza,west_spine_west,2,bridge,bridge over Connaught Road Central
 rumsey_carpark,west_spine_west,2,bridge,bridge along Connaught Road Central
-harbour_bldg,west_spine_central,2,bridge,bridge along Connaught Road Central
+harbour_building,west_spine_central,2,bridge,bridge along Connaught Road Central
 two_chinachem,west_spine_east,2,bridge,bridge along Connaught Road Central
 one_ifc,west_spine_east,6,bridge,bridge along Connaught Road Central
 west_spine_west,west_spine_central,6,bridge,bridge along Connaught Road Central
@@ -555,9 +555,9 @@ the_forum,3_exchange_square,4,covered_walkway,covered walkway
 central_bus_terminus,1&2_exchange_square,2,escalator,escalator
 central_bus_terminus,3_exchange_square,2,escalator,escalator
 ifc_mall,1&2_exchange_square,4,bridge,bridge
-yue_thai_bldg,sheung_wan_concourse_mid,4,internal,Sheung Wan Exit C
-kam_sang_bldg,sheung_wan_concourse_mid,4,internal,Sheung Wan Exit B
-tung_hip_bldg,sheung_wan_concourse_mid,4,internal,Sheung Wan Exit A1
+yue_thai_building,sheung_wan_concourse_mid,4,internal,Sheung Wan Exit C
+kam_sang_building,sheung_wan_concourse_mid,4,internal,Sheung Wan Exit B
+tung_hip_building,sheung_wan_concourse_mid,4,internal,Sheung Wan Exit A1
 shun_tak_centre,sheung_wan_concourse_mid,6,internal,Sheung Wan Exit D
 infinitus_plaza,sheung_wan_concourse_east,4,internal,Sheung Wan Exit E5
 golden_centre,sheung_wan_concourse_east,4,internal,Sheung Wan Exit E1
@@ -588,23 +588,23 @@ hang_seng_hq,central_market,2,bridge,bridge over Des Voeux Road Central
 central_market,100qrc,4,bridge,bridge over Queen's Road Central
 central_market,mid_levels_escalator,4,bridge,bridge over Queen's Road Central
 100qrc,mid_levels_escalator,2,bridge,bridge
-hang_seng_hq,nexxus_bldg,2,bridge,bridge over Queen Victoria Street
+hang_seng_hq,nexxus_building,2,bridge,bridge over Queen Victoria Street
 landmark_mall,alexandra_house,2,bridge,bridge over Des Voeux Road Central
-landmark_mall,bea_bldg,2,internal,internal Landmark connection
-landmark_mall,central_bldg,2,internal,internal Landmark connection
-central_bldg,central_tower,2,bridge,bridge over Queen's Road Central
-central_tower,entertainment_bldg,2,bridge,bridge over Wyndham Street
+landmark_mall,bea_building,2,internal,internal Landmark connection
+landmark_mall,central_building,2,internal,internal Landmark connection
+central_building,central_tower,2,bridge,bridge over Queen's Road Central
+central_tower,entertainment_building,2,bridge,bridge over Wyndham Street
 landmark_mall,9qrc,6,bridge,bridge over Ice House Street
 landmark_gloucester,landmark_mall,2,lift,office lift lobby
 landmark_edinburgh,landmark_mall,2,lift,office lift lobby
 landmark_mo,landmark_mall,2,lift,hotel lobby
 landmark_york,landmark_mall,2,lift,office lift lobby
-alexandra_house,princes_bldg,2,bridge,bridge over Ice House Street
-princes_bldg,mandarin_oriental,2,bridge,bridge over Chater Road
-princes_bldg,9qrc,4,bridge,bridge over Des Voeux Road Central
-princes_bldg,scb_bldg,4,bridge,bridge over Des Voeux Road Central
-9qrc,scb_bldg,2,bridge,Short Bridge
-scb_bldg,hsbc_bldg,2,bridge,Short Bridge
+alexandra_house,princes_building,2,bridge,bridge over Ice House Street
+princes_building,mandarin_oriental,2,bridge,bridge over Chater Road
+princes_building,9qrc,4,bridge,bridge over Des Voeux Road Central
+princes_building,scb_building,4,bridge,bridge over Des Voeux Road Central
+9qrc,scb_building,2,bridge,Short Bridge
+scb_building,hsbc_building,2,bridge,Short Bridge
 chater_garden,aia_central,7,bridge,bridge over Chater Road
 chater_garden,the_henderson,8,bridge,bridge over Murray Road
 the_henderson,aia_central,4,bridge,bridge over Cotton Tree Drive
@@ -681,7 +681,7 @@ admiralty_platform_erl,admiralty_concourse,4,fare_gate,fare gates to/from East R
 
 // --- WAN CHAI HUB ---
 wan_chai_platform,wan_chai_concourse,2,fare_gate,fare gates
-wan_chai_concourse,china_overseas_bldg,2,internal,Exit C
+wan_chai_concourse,china_overseas_building,2,internal,Exit C
 wan_chai_concourse,immigration_tower,6,bridge,Exit A5 Footbridge
 wan_chai_concourse,151_lockhart_road,3,bridge,Exit A5 Footbridge
 151_lockhart_road,immigration_tower,4,bridge,Footbridge
@@ -689,17 +689,23 @@ immigration_tower,central_plaza,2,bridge,bridge to Central Plaza
 immigration_tower,revenue_tower,2,escalator,covered walkway
 central_plaza,hkcec,2,bridge,bridge to HKCEC
 hkcec,great_eagle_ctr,4,bridge,bridge over Fleming Road
-great_eagle_ctr,harbour_ctr,2,internal,Podium
+great_eagle_ctr,harbour_ctr,2,internal,covered walkway
 great_eagle_ctr,st_regis,4,bridge,bridge over Fleming Road
 harbour_ctr,wcn_junction,1,bridge,bridge
 shk_ctr,hrsc,2,bridge,bridge
 wcsp,wcn_junction,1,bridge,bridge
-causeway_ctr,wcn_junction,3,bridge,bridge
-causeway_ctr,shk_ctr,4,escalator,covered walkway across Harbour Drive
+brim28_gf,brim28_1f,2,escalator,escalator
+brim28_1f,wcn_junction,3,bridge,bridge
+brim28_gf,shk_ctr,2,covered_walkway,walk across Harbour Drive on G/F under footbridge
+brim28_gf,apartment_kapok,1,covered_walkway,covered walkway
+brim28_gf,causeway_centre,1,covered_walkway,covered walkway
 shk_ctr,capital_ctr,6,bridge,bridge over Gloucester Road
 central_plaza,st_regis,8,bridge,bridge over Harbour Road
-st_regis,cr_bldg,2,internal,Podium
-cr_bldg,causeway_ctr,4,internal,Podium
+st_regis,cr_building,2,internal,covered walkway
+cr_building,brim28_1f,4,internal,covered walkway
+brim28_gf,ak_building,5,bridge,take lift to footbridge and cross Gloucester Road,uni
+ak_building,brim28_gf,5,bridge,cross Gloucester Road via footbridge and take lift to G/F,uni
+ak_building,novotel_wanchai,2,bridge,bridge
 wan_chai_concourse,southorn_stadium,4,internal,Exit B2 to Southorn Stadium
 wan_chai_concourse,lee_tung_avenue,4,tunnel,Exit D to Lee Tung Avenue
 
