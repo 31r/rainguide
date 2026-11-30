@@ -1109,7 +1109,8 @@ lek_yuen_estate,sha_tin_junction,3,bridge,bridge
 lek_yuen_estate,wo_che_estate,8,bridge,bridge
 wo_che_estate,fung_wo_estate,2,bridge,bridge
 sha_tin_central_pti,mei_tin_estate,20,paid_bus,KMB 283
-sha_tin_central_pti,chun_yeung_estate,20,paid_bus,KMB 285
+sha_tin_central_pti,chun_yeung_estate,20,paid_bus,KMB 85/280X/285,uni
+chun_yeung_estate,sha_tin_central_pti,20,paid_bus,KMB 285,uni
 new_town_plaza1,shui_chuen_o_pti,20,paid_bus,KMB 288
 shui_chuen_o_pti,shui_chuen_o_estate,5,covered_walkway,covered walkway
 
