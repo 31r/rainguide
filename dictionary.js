@@ -117,13 +117,14 @@
 					"hrsc": "🏸 Harbour Road Sports Centre / 港灣道體育館",
 					"hkcec": "🏛️ HKCEC / 香港會議展覽中心",
 					"immigration_tower": "🏛️ Immigration Tower / 入境事務大樓",
-					"lee_tung_avenue": "🛍️ Lee Tung Avenue / 利東街",
+					"lee_tung_avenue": "🛍️ Lee Tung Avenue (B1/F) / 利東街 (地庫一樓)",
 					"novotel_wanchai": "🏨 Novotel Century Hong Kong / 香港諾富特世紀酒店",
 					"revenue_tower": "🏛️ Revenue Tower / 稅務大樓",
 					"six_pacific_place": "🏢 Six Pacific Place / 太古廣場六座",
 					"southorn_stadium": "🏸 Southorn Stadium / 修頓體育館",
 					"st_regis": "🏨 St. Regis Hong Kong / 香港瑞吉酒店",
 					"shk_ctr": "🏢 Sun Hung Kai Centre / 新鴻基中心",
+					"the_avenue": "🏘️ The Avenue (Towers 1-3) / 囍滙 (第1-3座)",
 					"wcsp": "🏊 Wan Chai Swimming Pool / 灣仔游泳池"
 				},
 				"Causeway Bay (銅鑼灣)": {

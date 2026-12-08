@@ -708,6 +708,7 @@ ak_building,brim28_gf,5,bridge,cross Gloucester Road via footbridge and take lif
 ak_building,novotel_wanchai,2,bridge,bridge
 wan_chai_concourse,southorn_stadium,4,internal,Exit B2 to Southorn Stadium
 wan_chai_concourse,lee_tung_avenue,4,tunnel,Exit D to Lee Tung Avenue
+lee_tung_avenue,the_avenue,2,lift,resident lift lobby
 
 // --- CAUSEWAY BAY HUB ---
 causeway_bay_platform,causeway_bay_concourse_a,2,fare_gate,fare gates to Exit A (Times Square)
