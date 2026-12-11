@@ -998,6 +998,7 @@ metro_city_phase_2,mcp_central,2,lift,resident lift lobby
 metro_city_phase_3,mcp_discovery,2,lift,resident lift lobby
 po_lam_concourse,the_pinnacle,3,bridge,Exit B3
 mcp_one,the_pinnacle,2,bridge,bridge over Wan Hang Road
+mcp_central,po_lam_pti,2,escalator,escalator
 mcp_central,po_lam_estate,4,bridge,bridge over Po Fung Road
 po_lam_estate,po_lam_commercial_complex,2,covered_walkway,covered walkway
 po_lam_estate,po_lam_sports_centre,2,covered_walkway,covered walkway
@@ -1005,6 +1006,7 @@ po_lam_commercial_complex,po_lam_sports_centre,2,covered_walkway,covered walkway
 po_lam_estate,ying_ming_court,2,covered_walkway,covered walkway
 mcp_one,mcp_discovery,2,bridge,bridge over Mau Tai Road
 mcp_discovery,verbena_heights,2,bridge,bridge over Mau Tai Road
+po_lam_pti,haven_of_hope_hospital,30,paid_bus,Green Minibus 107
 
 // --- LOHAS PARK HUB ---
 lohas_park_concourse,the_lohas,2,internal,Exit B
