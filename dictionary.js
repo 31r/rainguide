@@ -697,7 +697,7 @@
 				"Tseung Kwan O (將軍澳)": {
 					"beverly_garden": "🏘️ Beverly Garden / 富康花園",
 					"bauhinia_garden": "🏘️ Bauhinia Garden / 寶盈花園",
-					"haven_of_hope_hospital": "🏥 Haven of Hope Hospital / 靈實醫院"
+					"haven_of_hope_hospital": "🏥 Haven of Hope Hospital / 靈實醫院",
 					"hong_kong_velodrome": "🚲 Hong Kong Velodrome / 香港單車館",
 					"immigration_headquarters": "🏛️ Immigration Headquarters / 入境事務處總部",
 					"kwong_ming_court": "🏘️ Kwong Ming Court / 廣明苑",
