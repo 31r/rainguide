@@ -428,10 +428,16 @@ infinity_8,ping_shek_estate,2,bridge,bridge
 
 // --- KOWLOON BAY HUB ---
 kowloon_bay_concourse,telford_plaza,2,internal,Exits A/C
+telford_plaza,telford_house,4,bridge,bridge
 telford_plaza,megabox,15,free_shuttle,free shuttle
 kowloon_bay_concourse,east_kowloon_cultural_centre,4,internal,Exit B
 east_kowloon_cultural_centre,amoy_plaza,5,bridge,bridge over Ngau Tau Kok Road
-kowloon_bay_concourse,choi_ying_estate,8,bridge,Exit B and bridge
+kowloon_bay_concourse,choi_ying_place,8,bridge,Exit B and bridge
+choi_ying_place,choi_ying_estate,1,covered_walkway,covered walkway
+kowloon_bay_concourse,lower_ngau_tau_kok_estate,4,bridge,Exit A and bridge
+lower_ngau_tau_kok_estate,ntkmsb,2,bridge,bridge
+ntkmsb,on_kay_court,2,bridge,bridge
+lower_ngau_tau_kok_estate,upper_ngau_tau_kok_estate,4,bridge,bridge
 
 // --- KWUN TONG HUB ---
 kwun_tong_concourse,apm,2,internal,Exit A2

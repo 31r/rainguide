@@ -65,7 +65,7 @@
 					"princes_building": "🏢 Prince's Building / 太子大廈",
 					"scb_building": "🏦 Standard Chartered Bank / 渣打銀行大廈",
 					"the_forum": "🏢 The Forum / 富臨閣",
-					"the_henderson": "🏢 The Henderson",
+					"the_henderson": "🏢 The Henderson / 恆基宏峰",
 					"three_garden_road": "🏢 Three Garden Road / 花園道三號",
 					"wheelock_house": "🏢 Wheelock House / 會德豐大廈",
 					"world_wide_house": "🏢 World-Wide House / 環球大廈",
@@ -411,10 +411,16 @@
 			"Kwun Tong District (觀塘區)": {
 				"Kowloon Bay (九龍灣)": {
 					"amoy_plaza": "🛍️ Amoy Plaza / 淘大商場",
-					"choi_ying_estate": "🏘️ Choi Ying Estate / 彩盈邨",
+					"choi_ying_estate": "🏘️ Choi Ying Estate (Ying Fu/On House) / 彩盈邨 (盈富/安樓)",
+					"choi_ying_place": "🛍️ Choi Ying Place / 彩盈坊",
 					"east_kowloon_cultural_centre": "🎶 East Kowloon Cultural Centre / 東九文化中心",
+					"lower_ngau_tau_kok_estate": "🏘️ Lower Ngau Tak Kok Estate / 牛頭角下邨",
 					"megabox": "🛍️ MegaBox / 企業廣場5期",
-					"telford_plaza": "🛍️ Telford Plaza / 德福廣場"
+					"ntkmsb": "🐟 Ngau Tau Kok Municipal Services Building / 牛頭角市政大廈",
+					"on_kay_court": "🏘️ On Kay Court / 安基苑",
+					"telford_house": "🏢 Telford House / 德福大廈",
+					"telford_plaza": "🛍️ Telford Plaza / 德福廣場",
+					"upper_ngau_tau_kok_estate": "🏘️ Upper Ngau Tak Kok Estate / 牛頭角上邨"
 				},
 				"Kwun Tong (觀塘)": {
 					"apm": "🛍️ apm / 創紀之城5期",
